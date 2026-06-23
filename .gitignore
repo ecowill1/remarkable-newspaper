@@ -1,0 +1,5 @@
+venv/
+newspaper_content/
+__pycache__/
+.DS_Store
+*.pdf

@@ -1,0 +1,39 @@
+{
+    "version": 2,
+    "paper": {
+        "title": "My Daily Journal",
+        "subtitle": "Curated on demand from Readwise",
+        "page_profile": "remarkable2",
+        "layout": "auto",
+        "table_of_contents": true,
+        "style": "FifthAvenue",
+        "font_size": 8
+    },
+    "sources": [
+        {
+            "type": "rss",
+            "url": "file:///Users/will/Desktop/remarkable-newspaper/newspaper_content/feed_0.xml",
+            "body_source": "content"
+        },
+        {
+            "type": "rss",
+            "url": "file:///Users/will/Desktop/remarkable-newspaper/newspaper_content/feed_1.xml",
+            "body_source": "content"
+        },
+        {
+            "type": "rss",
+            "url": "file:///Users/will/Desktop/remarkable-newspaper/newspaper_content/feed_2.xml",
+            "body_source": "content"
+        },
+        {
+            "type": "rss",
+            "url": "file:///Users/will/Desktop/remarkable-newspaper/newspaper_content/feed_3.xml",
+            "body_source": "content"
+        },
+        {
+            "type": "rss",
+            "url": "file:///Users/will/Desktop/remarkable-newspaper/newspaper_content/feed_4.xml",
+            "body_source": "content"
+        }
+    ]
+}
