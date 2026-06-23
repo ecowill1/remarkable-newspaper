@@ -2,8 +2,12 @@ import os
 import requests
 from markdownify import markdownify as md
 from bs4 import BeautifulSoup
+from dotenv import load_dotenv
 
-READWISE_TOKEN = "tfifNnvgqR3KWciALuneeul21NndMm8cBZwPRjlnnGqszWq9A2" 
+# Load the variables from .env
+load_dotenv()
+READWISE_TOKEN = os.getenv("READWISE_TOKEN")
+
 OUTPUT_DIR = "./newspaper_content"
 
 def ensure_output_directory():
